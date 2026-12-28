@@ -5,3 +5,4 @@ Introductio to C programming language.
 3-name: Compiles a C file and creates an executable named cisfun.
 4-puts.c: Prints a string using puts and returns 0.
 5-printf.c: Prints a sentence using printf and returns 0.
+5-printf.c: Prints a sentence using printf and returns 0.

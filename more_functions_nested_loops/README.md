@@ -8,3 +8,4 @@
 - `5-more_numbers.c`: prints 0 to 14, ten times.
 - `6-print_line.c`: draws a straight line.
 - `7-print_diagonal.c`: draws a diagonal line.
+- `8-print_square.c`: prints a square.

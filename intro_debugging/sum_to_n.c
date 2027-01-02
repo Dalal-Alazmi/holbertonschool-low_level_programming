@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+/**
+ * sum_to_n - adds all integers from 1 to n
+ * @n: the last number to add
+ *
+ * Return: the sum of the integers from 1 to n
+ */
+int sum_to_n(int n)
+{
+	int i;
+	int sum = 0;
+
+	for (i = 1; i <= n; i++)
+		sum += i;
+
+	return (sum);
+}
